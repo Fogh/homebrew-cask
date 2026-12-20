@@ -1,6 +1,6 @@
 cask "pkgsmith" do
-  version "1.0.8"
-  sha256 "2879b1494d06e599d1d8288cbaebfa496551aee4042a7ab003c1a243003e9a49"
+  version "1.1.0"
+  sha256 "5bb3e8f1beb5380b856ddf7f21845ea09ec36cfed5639eecb10d8408afd6ea37"
 
   url "https://github.com/Fogh/pkg-updates/releases/download/#{version}/PKGSmith-#{version}-macos.zip"
   name "PKGSmith"
@@ -13,6 +13,7 @@ cask "pkgsmith" do
   end
 
   auto_updates true
+  conflicts_with cask: "pkgsmith@beta"
   depends_on macos: :tahoe
 
   app "PKGSmith.app"
