@@ -1,6 +1,6 @@
 cask "pkgsmith" do
-  version "1.1.0"
-  sha256 "5bb3e8f1beb5380b856ddf7f21845ea09ec36cfed5639eecb10d8408afd6ea37"
+  version "1.1.1"
+  sha256 "703b2599cadfb1fef1f5678de93d918c7f7bdb2d4638e10e95aedf15cfb7f72f"
 
   url "https://github.com/Fogh/pkg-updates/releases/download/#{version}/PKGSmith-#{version}-macos.zip"
   name "PKGSmith"
